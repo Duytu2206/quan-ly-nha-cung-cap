@@ -1,0 +1,5 @@
+# Không cho thực thi file script trong thư mục upload
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,4 @@
+# Apache/XAMPP: chỉ index.php, assets/ và uploads/ được truy cập trực tiếp
+RedirectMatch 404 /(app|config|database|layouts|modules)(/|$)
+RedirectMatch 404 /README\.md$
+Options -Indexes
