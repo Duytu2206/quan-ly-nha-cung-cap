@@ -1,6 +1,9 @@
 # Dữ liệu MySQL riêng của từng máy: máy mới sẽ tự tạo lại khi chạy chay-web.bat
 tools/mysql-data/
 
+# MySQL ban ZIP do chay-web.bat tu tai ve tren may moi
+tools/mysql/
+
 # Cấu hình riêng của Claude Code trên máy này
 .claude/
 
